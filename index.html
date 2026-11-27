@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
-<head><meta name="p:domain_verify" content="66bdacb1fb3f8ea4a10efb67ec6e91ef"/>
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vegetarischer Vibe – Rezepte</title>
@@ -1188,7 +1188,7 @@ footer a:hover, footer button.link-btn:hover {
     <div class="detail-toolbar">
       <button type="button" class="tool-btn" id="detailShopBtn" onclick="toggleCurrentShoppingList()">🛒 Auf die Einkaufsliste</button>
       <button type="button" class="tool-btn" id="detailFavBtn" onclick="toggleCurrentFavorite()">♡ Merken</button>
-      <button type="button" class="tool-btn" onclick="shareCurrentRecipe()">🔗 Link kopieren</button>
+      <button type="button" class="tool-btn" onclick="shareCurrentRecipe()">🔗 Rezeptlink kopieren</button>
       <button type="button" class="tool-btn" onclick="window.print()">🖨️ Drucken</button>
     </div>
   </div>
@@ -3153,9 +3153,17 @@ function renderDetailContent(recipe) {
   `;
 }
 
-function openRecipe(recipeId) {
-  const recipe = recipes.find((r) => r.id === recipeId);
+function getRecipeUrl(recipe) {
+  return `${window.location.origin}${window.location.pathname}#rezept-${recipe.id}`;
+}
+
+function openRecipe(recipeId, updateUrl = true) {
+  const recipe = recipes.find((r) => r.id === Number(recipeId));
   if (!recipe) return;
+
+  if (updateUrl) {
+    history.pushState({ recipeId: recipe.id }, "", getRecipeUrl(recipe));
+  }
 
   currentRecipeId = recipe.id;
   currentPortions = recipe.portions || 2;
@@ -3172,7 +3180,10 @@ function openRecipe(recipeId) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-function closeRecipe() {
+function closeRecipe(updateUrl = true) {
+  if (updateUrl && currentRecipeId !== null) {
+    history.replaceState({}, "", `${window.location.pathname}#rezepte`);
+  }
   currentRecipeId = null;
   document.getElementById("detail").style.display = "none";
   document.getElementById("beliebt").style.display = "block";
@@ -3305,14 +3316,15 @@ function clearShoppingList() {
 
 function shareCurrentRecipe() {
   const recipe = recipes.find((r) => r.id === currentRecipeId);
-  const shareUrl = recipe && recipe.youtubeUrl ? recipe.youtubeUrl : window.location.href;
+  if (!recipe) return;
+  const shareUrl = getRecipeUrl(recipe);
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(shareUrl).then(
-      () => showToast("Link in die Zwischenablage kopiert"),
-      () => showToast("Link bereit: " + shareUrl)
+      () => showToast("Rezeptlink kopiert – jetzt bei Pinterest einfügen"),
+      () => showToast("Rezeptlink: " + shareUrl)
     );
   } else {
-    showToast("Link bereit: " + shareUrl);
+    showToast("Rezeptlink: " + shareUrl);
   }
 }
 
@@ -3342,6 +3354,22 @@ function initApp() {
   renderPopular();
   renderVideos();
   renderRecipes();
+
+  // Open a recipe directly when its unique URL is visited or shared.
+  if (!window.recipeHashListenerBound) {
+    window.addEventListener("hashchange", () => {
+      const match = window.location.hash.match(/^#rezept-(\d+)$/);
+      if (match) {
+        openRecipe(Number(match[1]), false);
+      } else if (currentRecipeId !== null) {
+        closeRecipe(false);
+      }
+    });
+    window.recipeHashListenerBound = true;
+  }
+
+  const initialMatch = window.location.hash.match(/^#rezept-(\d+)$/);
+  if (initialMatch) openRecipe(Number(initialMatch[1]), false);
 
   const searchInput = document.getElementById("search");
   if (searchInput && !searchInput.dataset.bound) {
