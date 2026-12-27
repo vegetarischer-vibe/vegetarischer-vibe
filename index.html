@@ -1260,6 +1260,173 @@ footer a:hover, footer button.link-btn:hover {
 
 <script>
 const recipes = [
+  // ================= NEU: DEUTSCHE KLASSIKER (6) =================
+  {
+    id: 66,
+    popular: true,
+    title: "Käsespätzle mit Röstzwiebeln",
+    category: "Hauptgericht",
+    minutes: 25,
+    portions: 3,
+    difficulty: "Einfach",
+    tags: ["Deutsche Küche", "Schwäbisch", "Käse", "Unter 30 Min."],
+    youtubeUrl: "",
+    image: "images/cheese-spaetzle-fried-onions.jpg",
+    description: "Der schwäbische Klassiker: weiche Spätzle, geschmolzener Käse und goldbraune Röstzwiebeln. Deftig, einfach und wie gemacht für kalte Tage.",
+    ingredients: [
+      { amount: 500, unit: "g", name: "frische Spätzle (Kühlregal)" },
+      { amount: 150, unit: "g", name: "geriebener Bergkäse oder Emmentaler" },
+      { amount: 2, unit: "", name: "große Zwiebeln" },
+      { amount: 2, unit: "EL", name: "Butter" },
+      { amount: 100, unit: "ml", name: "Sahne" },
+      { amount: null, unit: "", name: "Salz, Pfeffer und 1 Prise Muskat" },
+      { amount: null, unit: "", name: "Schnittlauch zum Servieren" }
+    ],
+    steps: [
+      "Zwiebeln in dünne Ringe schneiden und in Butter bei mittlerer Hitze 10–12 Minuten goldbraun braten. Herausnehmen.",
+      "Spätzle nach Packungsangabe in Salzwasser garen und abgießen.",
+      "Sahne in der Pfanne kurz aufkochen, Spätzle und Käse dazugeben und rühren, bis der Käse schmilzt.",
+      "Mit Salz, Pfeffer und Muskat abschmecken. Mit Röstzwiebeln und Schnittlauch servieren."
+    ]
+  },
+  {
+    id: 67,
+    title: "Vegetarisches Bauernfrühstück",
+    category: "Frühstück",
+    minutes: 30,
+    portions: 2,
+    difficulty: "Einfach",
+    tags: ["Deutsche Küche", "Pfannengericht", "Kartoffeln", "Ei"],
+    youtubeUrl: "",
+    image: "images/vegetarian-farmers-breakfast.jpg",
+    description: "Knusprige Kartoffeln, Paprika, Champignons und Ei aus einer Pfanne – ganz ohne Speck, aber mit vollem Geschmack.",
+    ingredients: [
+      { amount: 500, unit: "g", name: "festkochende Kartoffeln, gekocht" },
+      { amount: 1, unit: "", name: "Zwiebel" },
+      { amount: 1, unit: "", name: "rote Paprika" },
+      { amount: 150, unit: "g", name: "Champignons" },
+      { amount: 4, unit: "", name: "Eier" },
+      { amount: 50, unit: "ml", name: "Milch" },
+      { amount: 50, unit: "g", name: "geriebener Käse" },
+      { amount: 2, unit: "EL", name: "Öl oder Butter" },
+      { amount: null, unit: "", name: "Salz, Pfeffer und Paprikapulver edelsüß" },
+      { amount: null, unit: "", name: "Schnittlauch" }
+    ],
+    steps: [
+      "Kartoffeln in Scheiben schneiden und in Öl 8–10 Minuten goldbraun braten.",
+      "Zwiebel, Paprika und Champignons klein schneiden, dazugeben und 5 Minuten mitbraten. Würzen.",
+      "Eier mit Milch verquirlen, über das Gemüse gießen und den Käse darüberstreuen.",
+      "Mit Deckel bei kleiner Hitze 5–7 Minuten stocken lassen. Mit Schnittlauch servieren."
+    ]
+  },
+  {
+    id: 68,
+    title: "Reibekuchen mit Apfelmus",
+    category: "Hauptgericht",
+    minutes: 30,
+    portions: 3,
+    difficulty: "Einfach",
+    tags: ["Deutsche Küche", "Rheinisch", "Kartoffeln", "Knusprig"],
+    youtubeUrl: "",
+    image: "images/potato-pancakes-apple-sauce.jpg",
+    description: "Knusprig außen, weich innen: rheinische Kartoffelpuffer wie vom Markt, dazu süßes Apfelmus.",
+    ingredients: [
+      { amount: 800, unit: "g", name: "mehligkochende Kartoffeln" },
+      { amount: 1, unit: "", name: "Zwiebel" },
+      { amount: 1, unit: "", name: "Ei" },
+      { amount: 2, unit: "EL", name: "Mehl" },
+      { amount: null, unit: "", name: "Salz, Pfeffer und 1 Prise Muskat" },
+      { amount: null, unit: "", name: "Öl zum Braten" },
+      { amount: 250, unit: "g", name: "Apfelmus zum Servieren" }
+    ],
+    steps: [
+      "Kartoffeln und Zwiebel fein reiben. In einem Tuch kräftig ausdrücken – so werden die Puffer knusprig.",
+      "Mit Ei, Mehl und Gewürzen vermischen.",
+      "Öl in der Pfanne erhitzen. Je 1–2 EL Masse flach drücken und pro Seite 3–4 Minuten goldbraun braten.",
+      "Auf Küchenpapier abtropfen lassen und mit Apfelmus servieren."
+    ]
+  },
+  {
+    id: 69,
+    title: "Senfeier mit Salzkartoffeln",
+    category: "Hauptgericht",
+    minutes: 25,
+    portions: 2,
+    difficulty: "Einfach",
+    tags: ["Deutsche Küche", "Hausmannskost", "Ei", "Unter 30 Min."],
+    youtubeUrl: "",
+    image: "images/eggs-mustard-sauce-potatoes.jpg",
+    description: "Berliner Hausmannskost: gekochte Eier in cremiger, würziger Senfsauce mit Kartoffeln. Wenige Zutaten, großer Geschmack.",
+    ingredients: [
+      { amount: 6, unit: "", name: "Eier" },
+      { amount: 600, unit: "g", name: "Kartoffeln" },
+      { amount: 40, unit: "g", name: "Butter" },
+      { amount: 2, unit: "EL", name: "Mehl" },
+      { amount: 400, unit: "ml", name: "Milch" },
+      { amount: 3, unit: "EL", name: "mittelscharfer Senf" },
+      { amount: 1, unit: "TL", name: "Zucker" },
+      { amount: null, unit: "", name: "Salz und Pfeffer" },
+      { amount: null, unit: "", name: "Petersilie" }
+    ],
+    steps: [
+      "Kartoffeln schälen und in Salzwasser ca. 20 Minuten garen.",
+      "Eier 8 Minuten kochen, abschrecken und pellen.",
+      "Butter schmelzen, Mehl einrühren und kurz anschwitzen. Milch nach und nach einrühren und 3 Minuten köcheln lassen.",
+      "Senf, Zucker, Salz und Pfeffer einrühren. Eier halbieren, in die Sauce legen und kurz warm werden lassen. Mit Kartoffeln und Petersilie servieren."
+    ]
+  },
+  {
+    id: 70,
+    title: "Vegetarischer Flammkuchen mit Zwiebeln & Kräutern",
+    category: "Hauptgericht",
+    minutes: 20,
+    portions: 2,
+    difficulty: "Einfach",
+    tags: ["Deutsche Küche", "Feierabend", "Ofen", "Unter 30 Min."],
+    youtubeUrl: "",
+    image: "images/vegetarian-flammkuchen.jpg",
+    description: "Hauchdünn und knusprig, mit Crème fraîche statt Tomatensauce – das ist der Unterschied zur Pizza.",
+    ingredients: [
+      { amount: 1, unit: "", name: "fertiger Flammkuchenteig (oder dünner Pizzateig)" },
+      { amount: 150, unit: "g", name: "Crème fraîche" },
+      { amount: 1, unit: "", name: "große Zwiebel" },
+      { amount: 100, unit: "g", name: "geriebener Käse" },
+      { amount: null, unit: "", name: "Salz und Pfeffer" },
+      { amount: null, unit: "", name: "Schnittlauch oder Petersilie" }
+    ],
+    steps: [
+      "Ofen auf 250 °C Ober-/Unterhitze vorheizen (so heiß wie möglich).",
+      "Teig auf Backpapier ausrollen, Crème fraîche dünn verstreichen und würzen.",
+      "Zwiebel in feine Ringe schneiden und mit dem Käse auf dem Teig verteilen.",
+      "8–10 Minuten backen, bis die Ränder knusprig und leicht gebräunt sind. Mit Kräutern bestreuen und sofort servieren."
+    ]
+  },
+  {
+    id: 71,
+    title: "Rote Grütze mit Vanillesauce",
+    category: "Dessert & Backen",
+    minutes: 15,
+    portions: 4,
+    difficulty: "Einfach",
+    tags: ["Deutsche Küche", "Dessert", "Beeren", "Norddeutsch"],
+    youtubeUrl: "",
+    image: "images/red-berry-gruetze-vanilla-sauce.jpg",
+    description: "Der norddeutsche Dessert-Klassiker: rote Beeren in leicht gebundenem Saft, dazu kalte Vanillesauce. Plus mindestens 1 Stunde Kühlzeit.",
+    ingredients: [
+      { amount: 500, unit: "g", name: "gemischte rote Beeren (frisch oder TK)" },
+      { amount: 250, unit: "ml", name: "Kirsch- oder Johannisbeersaft" },
+      { amount: 60, unit: "g", name: "Zucker" },
+      { amount: 2, unit: "EL", name: "Speisestärke" },
+      { amount: 1, unit: "TL", name: "Zitronensaft" },
+      { amount: 250, unit: "ml", name: "Vanillesauce oder Vanilleeis" }
+    ],
+    steps: [
+      "Saft mit Zucker aufkochen. Stärke in etwas kaltem Saft anrühren, einrühren und 1 Minute köcheln lassen.",
+      "Beeren und Zitronensaft dazugeben und nur kurz erhitzen – die Früchte sollen ganz bleiben.",
+      "In Gläser oder eine Schüssel füllen und mindestens 1 Stunde kalt stellen.",
+      "Mit Vanillesauce servieren."
+    ]
+  },
   // ================= HAUPTGERICHTE (10) =================
   {
     id: 1,
