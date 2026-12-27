@@ -1260,6 +1260,175 @@ footer a:hover, footer button.link-btn:hover {
 
 <script>
 const recipes = [
+  // ================= NEU: ÖSTERREICH, SCHWEIZ & DEUTSCHLAND (6) =================
+  {
+    id: 72,
+    popular: true,
+    title: "Älplermagronen mit Röstzwiebeln",
+    category: "Hauptgericht",
+    minutes: 30,
+    portions: 3,
+    difficulty: "Einfach",
+    tags: ["Schweizer Küche", "Käse", "Alpenküche", "Vegetarisch"],
+    youtubeUrl: "",
+    image: "images/swiss-aelplermagronen.jpg",
+    description: "Schweizer Alpenklassiker: Makkaroni und Kartoffeln in cremiger Käsesauce mit knusprigen Röstzwiebeln. Dazu passt Apfelmus.",
+    ingredients: [
+      { amount: 300, unit: "g", name: "Makkaroni oder Hörnli" },
+      { amount: 300, unit: "g", name: "Kartoffeln, gewürfelt" },
+      { amount: 200, unit: "ml", name: "Sahne" },
+      { amount: 150, unit: "g", name: "geriebener Bergkäse" },
+      { amount: 2, unit: "", name: "Zwiebeln" },
+      { amount: 2, unit: "EL", name: "Butter" },
+      { amount: null, unit: "", name: "Salz, Pfeffer und Muskat" },
+      { amount: null, unit: "", name: "Apfelmus zum Servieren" }
+    ],
+    steps: [
+      "Kartoffelwürfel in Salzwasser 8 Minuten vorkochen, dann die Makkaroni dazugeben und zusammen gar kochen. Abgießen.",
+      "Zwiebeln in Ringe schneiden und in Butter goldbraun und knusprig braten. Herausnehmen.",
+      "Sahne im Topf aufkochen, Makkaroni, Kartoffeln und Käse unterrühren, bis der Käse schmilzt.",
+      "Mit Salz, Pfeffer und Muskat abschmecken. Mit Röstzwiebeln und Apfelmus servieren."
+    ]
+  },
+  {
+    id: 73,
+    title: "Schupfnudeln mit Sauerkraut",
+    category: "Hauptgericht",
+    minutes: 20,
+    portions: 2,
+    difficulty: "Einfach",
+    tags: ["Deutsche Küche", "Sauerkraut", "Pfannengericht", "Unter 30 Min."],
+    youtubeUrl: "",
+    image: "images/schupfnudeln-sauerkraut.jpg",
+    description: "Goldbraun gebratene Schupfnudeln mit würzigem Sauerkraut und karamellisierten Zwiebeln – deftig und in 20 Minuten fertig.",
+    ingredients: [
+      { amount: 500, unit: "g", name: "Schupfnudeln (Kühlregal)" },
+      { amount: 400, unit: "g", name: "Sauerkraut" },
+      { amount: 1, unit: "", name: "große Zwiebel" },
+      { amount: 2, unit: "EL", name: "Butter oder Öl" },
+      { amount: 1, unit: "TL", name: "Zucker" },
+      { amount: null, unit: "", name: "Salz, Pfeffer und Kümmel nach Geschmack" },
+      { amount: null, unit: "", name: "Petersilie" }
+    ],
+    steps: [
+      "Zwiebel in Streifen schneiden und in Butter mit Zucker langsam goldbraun karamellisieren.",
+      "Sauerkraut ausdrücken, dazugeben und 5 Minuten mitbraten.",
+      "Schupfnudeln in einer zweiten Pfanne in etwas Butter rundum goldbraun braten.",
+      "Alles mischen, mit Salz, Pfeffer und Kümmel abschmecken und mit Petersilie servieren."
+    ]
+  },
+  {
+    id: 74,
+    title: "Erdäpfelgulasch",
+    category: "Hauptgericht",
+    minutes: 35,
+    portions: 3,
+    difficulty: "Einfach",
+    tags: ["Österreichische Küche", "Gulasch", "Kartoffeln", "Paprika"],
+    youtubeUrl: "",
+    image: "images/austrian-potato-goulash.jpg",
+    description: "Österreichisches Kartoffelgulasch in würziger Paprikasauce – ein einfaches, wärmendes Gericht ganz ohne Fleisch.",
+    ingredients: [
+      { amount: 800, unit: "g", name: "Kartoffeln, gewürfelt" },
+      { amount: 2, unit: "", name: "Zwiebeln" },
+      { amount: 1, unit: "", name: "rote Paprika" },
+      { amount: 2, unit: "EL", name: "Paprikapulver edelsüß" },
+      { amount: 1, unit: "EL", name: "Tomatenmark" },
+      { amount: 700, unit: "ml", name: "Gemüsebrühe" },
+      { amount: 2, unit: "EL", name: "Öl" },
+      { amount: null, unit: "", name: "Salz, Pfeffer, Majoran und Kümmel" },
+      { amount: null, unit: "", name: "Sauerrahm und Petersilie zum Servieren" }
+    ],
+    steps: [
+      "Zwiebeln würfeln und in Öl langsam goldbraun braten – das gibt dem Gulasch seine Farbe.",
+      "Tomatenmark und Paprikapulver kurz mitrösten, sofort mit Gemüsebrühe ablöschen.",
+      "Kartoffeln und Paprikastreifen dazugeben, würzen und 20–25 Minuten köcheln lassen, bis die Kartoffeln weich sind.",
+      "Einige Kartoffelstücke am Topfrand zerdrücken, damit die Sauce sämig wird. Mit Sauerrahm und Petersilie servieren."
+    ]
+  },
+  {
+    id: 75,
+    title: "Spinatknödel mit brauner Butter",
+    category: "Hauptgericht",
+    minutes: 40,
+    portions: 3,
+    difficulty: "Mittel",
+    tags: ["Österreichische Küche", "Knödel", "Spinat", "Alpenküche"],
+    youtubeUrl: "",
+    image: "images/spinach-dumplings-brown-butter.jpg",
+    description: "Saftige Spinatknödel aus altbackenen Brötchen, mit nussiger brauner Butter und Parmesan – ein Klassiker aus Südtirol und Österreich.",
+    ingredients: [
+      { amount: 250, unit: "g", name: "altbackene Brötchen, gewürfelt" },
+      { amount: 300, unit: "g", name: "Spinat (TK, aufgetaut und ausgedrückt)" },
+      { amount: 150, unit: "ml", name: "warme Milch" },
+      { amount: 2, unit: "", name: "Eier" },
+      { amount: 1, unit: "", name: "kleine Zwiebel" },
+      { amount: 60, unit: "g", name: "Butter" },
+      { amount: 40, unit: "g", name: "geriebener Parmesan" },
+      { amount: null, unit: "", name: "Salz, Pfeffer und Muskat" }
+    ],
+    steps: [
+      "Brötchenwürfel mit warmer Milch übergießen und 10 Minuten ziehen lassen.",
+      "Zwiebel fein würfeln, Spinat grob hacken. Mit Eiern und Gewürzen unter die Brötchenmasse mischen und 10 Minuten ruhen lassen.",
+      "Mit nassen Händen 9–12 Knödel formen und in leicht siedendem Salzwasser 12–15 Minuten gar ziehen lassen.",
+      "Butter in einer Pfanne bräunen, bis sie nussig duftet. Knödel damit übergießen und mit Parmesan servieren."
+    ]
+  },
+  {
+    id: 76,
+    title: "Obatzda mit Brezn",
+    category: "Frühstück",
+    minutes: 10,
+    portions: 4,
+    difficulty: "Einfach",
+    tags: ["Bayerische Küche", "Aufstrich", "Brotzeit", "Unter 30 Min."],
+    youtubeUrl: "",
+    image: "images/obatzda-pretzel.jpg",
+    description: "Bayerischer Käseaufstrich aus Camembert, Butter und Paprika – in 10 Minuten gemacht, am besten mit frischer Brezn und Radieschen.",
+    ingredients: [
+      { amount: 250, unit: "g", name: "reifer Camembert" },
+      { amount: 60, unit: "g", name: "weiche Butter" },
+      { amount: 2, unit: "EL", name: "Frischkäse" },
+      { amount: 1, unit: "TL", name: "Paprikapulver edelsüß" },
+      { amount: 1, unit: "", name: "kleine rote Zwiebel" },
+      { amount: null, unit: "", name: "Salz, Pfeffer und Kümmel" },
+      { amount: 4, unit: "", name: "Brezn und Radieschen zum Servieren" }
+    ],
+    steps: [
+      "Camembert mit einer Gabel grob zerdrücken – kleine Stückchen dürfen bleiben.",
+      "Butter, Frischkäse und Paprikapulver unterrühren, bis eine cremige Masse entsteht.",
+      "Mit Salz, Pfeffer und Kümmel abschmecken.",
+      "Mit Zwiebelringen bestreuen und mit Brezn und Radieschen servieren."
+    ]
+  },
+  {
+    id: 77,
+    title: "Kaiserschmarrn mit Zwetschgenröster",
+    category: "Dessert & Backen",
+    minutes: 25,
+    portions: 3,
+    difficulty: "Einfach",
+    tags: ["Österreichische Küche", "Dessert", "Alpenküche", "Süß"],
+    youtubeUrl: "",
+    image: "images/kaiserschmarrn-plum-compote.jpg",
+    description: "Fluffiger, zerrissener Pfannkuchen mit Puderzucker und warmem Zwetschgenröster – der österreichische Hüttenklassiker für zu Hause.",
+    ingredients: [
+      { amount: 4, unit: "", name: "Eier, getrennt" },
+      { amount: 250, unit: "ml", name: "Milch" },
+      { amount: 150, unit: "g", name: "Mehl" },
+      { amount: 40, unit: "g", name: "Zucker" },
+      { amount: 40, unit: "g", name: "Butter" },
+      { amount: 400, unit: "g", name: "Zwetschgen (frisch oder TK)" },
+      { amount: 2, unit: "EL", name: "Zucker für den Röster" },
+      { amount: null, unit: "", name: "1 Prise Salz, Puderzucker und Zimt" }
+    ],
+    steps: [
+      "Zwetschgen mit Zucker und einem Schuss Wasser 8–10 Minuten köcheln lassen, bis sie weich sind.",
+      "Eigelb, Milch, Mehl, Zucker und Salz zu einem glatten Teig verrühren. Eiweiß steif schlagen und vorsichtig unterheben.",
+      "Butter in einer großen Pfanne schmelzen, Teig hineingeben und bei mittlerer Hitze 4–5 Minuten backen. Wenden und weitere 3 Minuten backen.",
+      "Mit zwei Gabeln in Stücke reißen, kurz karamellisieren lassen. Mit Puderzucker bestäuben und mit Zwetschgenröster servieren."
+    ]
+  },
   // ================= NEU: DEUTSCHE KLASSIKER (6) =================
   {
     id: 66,
